@@ -94,7 +94,7 @@ h2{font-weight:700;font-size:28px;line-height:1.25;color:var(--darkest);letter-s
 .ico svg{width:22px;height:22px}
 .ico.o{background:var(--orange-100);color:var(--orange)}
 .ico.b{background:var(--offre);color:var(--blue)}
-.tile h3{font-size:16px;font-weight:600;color:var(--darkest);line-height:1.35}
+.tile h3{font-size:16px;font-weight:600;color:var(--darkest);line-height:1.35;margin-bottom:4px}
 .tile p{font-size:14px;line-height:1.55;color:var(--g900)}
 @media (max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.tiles{grid-template-columns:1fr}.tile{flex-direction:row;align-items:flex-start;gap:14px}}
@@ -119,25 +119,26 @@ h2{font-weight:700;font-size:28px;line-height:1.25;color:var(--darkest);letter-s
 @media (max-width:820px){.figs{grid-template-columns:1fr;gap:10px}.fig{display:flex;align-items:center;gap:14px;padding:14px 16px}.fig b{font-size:30px;margin:0;min-width:84px}.xp{grid-template-columns:1fr}}
 
 /* pourquoi moi : cartes retournables */
-.flips{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.flip{position:relative;height:200px;border:0;background:none;padding:0;cursor:pointer;perspective:900px;text-align:left;color:inherit;font-size:inherit}
+.flips{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.flip .ico{width:34px;height:34px;border-radius:10px}.flip .ico svg{width:18px;height:18px}
+.flip{position:relative;height:128px;border:0;background:none;padding:0;cursor:pointer;perspective:900px;text-align:left;color:inherit;font-size:inherit}
 .flip .in{position:absolute;inset:0;transition:transform .5s ease;transform-style:preserve-3d}
 .flip[aria-pressed="true"] .in{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:18px 16px;display:flex;flex-direction:column}
+.face{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:12px 14px;display:flex;flex-direction:column}
 .front{background:var(--white);border:1px solid var(--g200);justify-content:space-between}
-.front .word{font-size:19px;font-weight:700;color:var(--darkest);line-height:1.2}
-.front .hint{font-size:12.5px;color:var(--g500);display:flex;align-items:center;gap:6px}
+.front .word{font-size:16px;font-weight:700;color:var(--darkest);line-height:1.2}
+.front .hint{font-size:11.5px;color:var(--g500);display:flex;align-items:center;gap:6px}
 .front .hint svg{width:14px;height:14px}
-.back{transform:rotateY(180deg);background:var(--darkest);color:var(--lightest);font-size:14px;line-height:1.55;justify-content:center}
-.back b{color:var(--orange);font-weight:600;display:block;margin-bottom:6px;font-size:14px}
+.back{transform:rotateY(180deg);background:var(--darkest);color:var(--lightest);font-size:12.5px;line-height:1.45;justify-content:center}
+.back b{color:var(--orange);font-weight:600;display:block;margin-bottom:3px;font-size:13px}
 .flip:nth-child(4n+2) .back{background:var(--blue)}
 .flip:nth-child(4n+3) .back{background:var(--orange);color:var(--white)}
 .flip:nth-child(4n+3) .back b{color:var(--darkest)}
 .flip:nth-child(4n+4) .back{background:var(--blue-600)}
 .flip:nth-child(4n+4) .back b{color:var(--orange-100)}
 .flip:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:18px}
-@media (max-width:900px){.flips{grid-template-columns:repeat(2,1fr)}.flip{height:210px}}
-@media (max-width:400px){.flip{height:236px}.back{font-size:13.5px}.front .word{font-size:17px}}
+@media (max-width:900px){.flips{grid-template-columns:repeat(2,1fr)}.flip{height:150px}}
+@media (max-width:400px){.flip{height:166px}.back{font-size:12px}.front .word{font-size:15px}}
 
 /* roadmap */
 .road{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -246,12 +247,12 @@ dialog::backdrop{background:rgba(4,7,22,.65)}
   <div class="wrap">
     <div class="head"><span class="chip">1</span><span class="eyebrow">Vos enjeux</span></div>
     <h2>Des grands comptes activés : maintenant, il faut tenir la cadence</h2>
-    <p class="intro">Cette année, la majorité de votre croissance vient de grands comptes stratégiques, avec des décideurs pour qui la data est un sujet de fond ; c'est pourquoi je lis votre offre ainsi : <strong>démultiplier l'impact des dirigeants</strong>, avec un appui à la fois opérationnel et stratégique, et être garante de la bonne organisation de l'équipe de direction.</p>
+    <p class="intro">Cette année, la majorité de votre croissance vient de l'activation de grands comptes stratégiques, avec des décideurs pour qui la data est un sujet de fond ; c'est pourquoi je lis votre offre ainsi : être le bras droit des dirigeants et leur représentante auprès des équipes, pour <strong>démultiplier leur impact</strong> avec un appui opérationnel et stratégique, et être garante de la bonne organisation de l'équipe de direction.</p>
     <div class="tiles">
-      <div class="tile"><span class="ico o"><svg><use href="#i-compass"/></svg></span><div><h3>Un cap clair</h3><p>La stratégie à 12 mois et la strategic review annuelle, construites avec vous</p></div></div>
-      <div class="tile"><span class="ico b"><svg><use href="#i-cal"/></svg></span><div><h3>Un weekly qui décide</h3><p>Des sujets priorisés, un agenda tenu, des décisions suivies d'une semaine à l'autre</p></div></div>
-      <div class="tile"><span class="ico o"><svg><use href="#i-flag"/></svg></span><div><h3>Des chantiers qui atterrissent</h3><p>Chaque chantier stratégique a un responsable, accompagné jusqu'au bout</p></div></div>
-      <div class="tile"><span class="ico b"><svg><use href="#i-mega"/></svg></span><div><h3>Une vision partagée</h3><p>Monthly meeting, keynote semestrielle : toutes les équipes savent où va Theodo Data &amp; AI</p></div></div>
+      <div class="tile"><span class="ico o"><svg><use href="#i-compass"/></svg></span><div><h3>Construire la stratégie</h3><p>Avec le CEO et le CTO : la stratégie à 12 mois (vision, leviers de croissance) et la strategic review annuelle</p></div></div>
+      <div class="tile"><span class="ico b"><svg><use href="#i-cal"/></svg></span><div><h3>Faire réussir la stratégie</h3><p>Prioriser, leader le weekly dirigeants, organiser l'agenda, les après-midis et week-ends strat ; diffuser la vision : monthly, keynote semestrielle</p></div></div>
+      <div class="tile"><span class="ico o"><svg><use href="#i-flag"/></svg></span><div><h3>Faire atterrir les chantiers</h3><p>Identifier les chantiers stratégiques de Theodo Data &amp; AI, suivre et accompagner leurs responsables</p></div></div>
+      <div class="tile"><span class="ico b"><svg><use href="#i-layers"/></svg></span><div><h3>Piloter un projet groupe</h3><p>Par exemple la mise en place d'un SIRH, à l'échelle du groupe Theodo</p></div></div>
     </div>
   </div>
 </section>
@@ -266,8 +267,8 @@ dialog::backdrop{background:rgba(4,7,22,.65)}
       <div class="fig f3"><b>20</b><span>financements structurés montés chez Bpifrance</span></div>
     </div>
     <div class="xp">
-      <div class="item"><span class="ico o"><svg><use href="#i-user"/></svg></span><div><h3>Aux côtés d'un directeur général</h3><p>Chez Onepoint, j'ai accompagné un DG d'assurance dans sa prise de poste, en direct avec lui : je préparais ses comités de direction et ses conseils d'administration, puis je suivais les décisions jusqu'à leur mise en œuvre.</p></div></div>
-      <div class="item"><span class="ico b"><svg><use href="#i-layers"/></svg></span><div><h3>Piloter un projet d'envergure</h3><p>Pour une grande banque française, j'ai piloté un projet de 100 collaborateurs pour créer une banque en ligne, de sa conception à sa mise sur le marché, avec l'animation des comités décisionnels.</p></div></div>
+      <div class="item"><span class="ico o"><svg><use href="#i-user"/></svg></span><div><h3>Aux côtés d'un directeur général</h3><p>Chez Onepoint, j'ai accompagné la direction générale d'un assureur : analyse des indicateurs de performance, préparation des supports d'intervention en comité de direction et en conseil d'administration.</p></div></div>
+      <div class="item"><span class="ico b"><svg><use href="#i-layers"/></svg></span><div><h3>Piloter un projet d'envergure</h3><p>Pour une grande banque française, j'ai piloté un projet de 100 collaborateurs pour créer une banque en ligne, de sa conception à sa mise sur le marché, avec l'animation des comités décisionnels ; chez un assureur, chef de projet : organisation et animation des instances de décision.</p></div></div>
       <div class="item"><span class="ico b"><svg><use href="#i-pin"/></svg></span><div><h3>Partir du terrain</h3><p>Chez un grand assureur, 2 semaines avec les équipes avant de proposer quoi que ce soit ; diagnostic, leviers, business cases pour arbitrer : au total, 12 % de réduction des coûts sur toute l'entité.</p></div></div>
       <div class="item"><span class="ico o"><svg><use href="#i-chart"/></svg></span><div><h3>Lire les chiffres</h3><p>2 ans chez Bpifrance : 20 financements structurés et 100 garanties instruites ; une base utile pour la suite que vous décrivez, vers un rôle de direction opérationnelle ou financière.</p></div></div>
     </div>
@@ -281,14 +282,14 @@ dialog::backdrop{background:rgba(4,7,22,.65)}
     <h2>8 mots, et ce qu'il y a derrière</h2>
     <p class="intro">Cliquez sur une carte : derrière chaque mot, un exemple concret.</p>
     <div class="flips">
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-flag"/></svg></span><span class="word">Doer</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Doer</b>Votre offre cherche un « doer » : c'est le mot qui me décrit le mieux ; ce que j'aime, c'est voir une décision devenir une action, puis un résultat.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-cal"/></svg></span><span class="word">Organisée</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Organisée</b>Structure, suivi des décisions, plusieurs sujets de front arbitrés selon les urgences : préparer les comités d'un DG et vérifier, semaine après semaine, que tout avance.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-chart"/></svg></span><span class="word">Analytique</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Analytique</b>2 ans à instruire des financements chez Bpifrance, 3 ans de business cases en conseil : transformer un problème complexe en options claires.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-user"/></svg></span><span class="word">À l'écoute</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>À l'écoute</b>En conseil, j'ai travaillé avec des DG comme avec des équipes terrain : le bon relationnel que vous demandez, c'est d'abord savoir écouter chacun.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-compass"/></svg></span><span class="word">Sparring partner</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Sparring partner</b>Pas peur de challenger ni d'être challengée : c'est ainsi que j'ai toujours travaillé avec mes partners, et j'espère pouvoir l'être pour vous.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-pin"/></svg></span><span class="word">Proche du terrain</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Proche du terrain</b>Chez un grand assureur, 2 semaines avec les équipes avant de proposer quoi que ce soit : les bonnes décisions partent de ceux qui font.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-hand"/></svg></span><span class="word">Loyale et discrète</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Loyale et discrète</b>Comités de direction, conseils d'administration : la confidentialité des informations sensibles fait partie de mon quotidien depuis 5 ans.</span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-bulb"/></svg></span><span class="word">À l'aise avec l'IA</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>À l'aise avec l'IA</b>Sur mon temps libre, je construis avec l'IA : des sites pour des commerçants et des formations à Claude pour des professionnels.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-flag"/></svg></span><span class="word">Doer</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Doer</b>Votre offre cherche un « doer » : c'est le mot qui me décrit le mieux ; j'aime voir une décision devenir un résultat.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-cal"/></svg></span><span class="word">Organisée</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Organisée</b>Organiser et animer des instances de décision, mener plusieurs sujets de front, arbitrer selon les urgences.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-chart"/></svg></span><span class="word">Analytique</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Analytique</b>20 financements structurés chez Bpifrance, des business cases en conseil : des options claires pour arbitrer.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-user"/></svg></span><span class="word">À l'écoute</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>À l'écoute</b>Des DG aux équipes terrain : le bon relationnel que vous demandez commence par écouter chacun.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-compass"/></svg></span><span class="word">Sparring partner</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Sparring partner</b>Pas peur de challenger ni d'être challengée ; j'espère pouvoir être votre sparring partner.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-pin"/></svg></span><span class="word">Proche du terrain</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Proche du terrain</b>Chez un grand assureur, 2 semaines avec les équipes avant de proposer quoi que ce soit.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico b"><svg><use href="#i-hand"/></svg></span><span class="word">Loyale et discrète</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>Loyale et discrète</b>Comités de direction, conseils d'administration : la confidentialité fait partie de mon quotidien.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="in"><span class="face front"><span class="ico o"><svg><use href="#i-bulb"/></svg></span><span class="word">À l'aise avec l'IA</span><span class="hint"><svg><use href="#i-flip"/></svg>Retourner</span></span><span class="face back"><b>À l'aise avec l'IA</b>Sur mon temps libre, je construis avec l'IA : des sites pour commerçants et des formations à Claude.</span></span></button>
     </div>
   </div>
 </section>
